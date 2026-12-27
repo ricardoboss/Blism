@@ -69,6 +69,9 @@ jobs:
             echo "discovered: project=${project}"
           }
 
+          # Root-level core package
+          add_package Blism.Core
+
           # Engines/<Package>
           for dir in Engines/*/; do
             add_package "$dir"
