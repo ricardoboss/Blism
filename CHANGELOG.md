@@ -1,3 +1,7 @@
+# 3.0.1
+
+- Fixed Core package not being released
+
 # 3.0.0
 
 - Added `Blism.Bundle.Languages.Blazor` and `Blism.Bundle.Languages` packages
