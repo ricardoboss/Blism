@@ -38,6 +38,12 @@
     <Project Path="Languages/Dart/Blism.Language.Dart.Core/Blism.Language.Dart.Core.csproj" />
     <Project Path="Languages/Dart/Blism.Language.Dart.Wpf/Blism.Language.Dart.Wpf.csproj" />
   </Folder>
+  <Folder Name="/Languages/Json/">
+    <Project Path="Languages/Json/Blism.Language.Json.Blazor.Test/Blism.Language.Json.Blazor.Test.csproj" />
+    <Project Path="Languages/Json/Blism.Language.Json.Blazor/Blism.Language.Json.Blazor.csproj" />
+    <Project Path="Languages/Json/Blism.Language.Json.Core/Blism.Language.Json.Core.csproj" />
+    <Project Path="Languages/Json/Blism.Language.Json.Wpf/Blism.Language.Json.Wpf.csproj" />
+  </Folder>
   <Folder Name="/Languages/Php/">
     <Project Path="Languages/Php/Blism.Language.Php.Blazor/Blism.Language.Php.Blazor.csproj" />
     <Project Path="Languages/Php/Blism.Language.Php.Core/Blism.Language.Php.Core.csproj" />

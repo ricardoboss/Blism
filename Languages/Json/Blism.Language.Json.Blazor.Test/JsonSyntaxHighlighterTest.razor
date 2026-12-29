@@ -1,0 +1,40 @@
+@inherits BunitContext
+
+@code {
+	[Test]
+	public void TestRenderJsonObject()
+	{
+		const string source = "{\"key\": \"val\", \"num\": 42, \"ok\": true, \"nil\": null}";
+
+		var theme = new TestTheme();
+
+		var component = Render(@<JsonSyntaxHighlighter Theme="@theme" Code="@source"/>);
+
+		component.MarkupMatches(@<pre style="background:#1e1e1e;color:#d4d4d4;" diff:whitespace="RemoveWhitespaceNodes">
+  <span style="">{</span>
+  <span style="color:#94dbfd;">"key"</span>
+  <span style="">:</span>
+  <span style=""></span>
+  <span style="color:#cc884e;">"val"</span>
+  <span style="">,</span>
+  <span style=""></span>
+  <span style="color:#94dbfd;">"num"</span>
+  <span style="">:</span>
+  <span style=""></span>
+  <span style="color:#b3cca4;">42</span>
+  <span style="">,</span>
+  <span style=""></span>
+  <span style="color:#94dbfd;">"ok"</span>
+  <span style="">:</span>
+  <span style=""></span>
+  <span style="color:#47a2ed;font-weight:bold;">true</span>
+  <span style="">,</span>
+  <span style=""></span>
+  <span style="color:#94dbfd;">"nil"</span>
+  <span style="">:</span>
+  <span style=""></span>
+  <span style="color:#47a2ed;font-weight:bold;">null</span>
+  <span style="">}</span>
+</pre>);
+	}
+}

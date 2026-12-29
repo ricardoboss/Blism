@@ -22,6 +22,7 @@ dotnet add package Blism.Language.CSharp # Repeat for other languages
 
 - C#
 - Dart
+- JSON
 - YAML
 - Bash
 - PHP
